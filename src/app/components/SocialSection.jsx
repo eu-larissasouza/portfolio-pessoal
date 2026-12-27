@@ -81,7 +81,8 @@ export default function SocialSection() {
       <div className="closing-panel">
         <p>{t('Obrigada por passar por aqui')}</p>
         <h3>
-          {t('Aprecie cada momento da sua jornada.')}
+          <span>{t('Aprecie cada momento da')}</span>
+          <span className="closing-title-tail">{t('sua jornada.')}</span>
         </h3>
         <strong className="signature">
           {t('Keep building. Keep learning. Keep sharing.')}

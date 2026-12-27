@@ -32,7 +32,7 @@ const HeroSection = () => {
     <section className="hero" id="inicio" aria-label={t('Apresentação')}>
       <figure className="hero-photo">
         <Image
-          src="/images/lary/lary-hero.jpg"
+          src="/images/lary/lary-capa.jpg"
           alt={t('Lary Souza apresentando uma palestra no palco')}
           fill
           priority
@@ -51,9 +51,6 @@ const HeroSection = () => {
             <span>{t('Mover o mundo através da tecnologia.')}</span>
             <strong>{t('Evoluir a engenharia através das pessoas.')}</strong>
           </p>
-          <div className="hero-actions">
-            <Link className="button button-primary" href="#palestras">{t('Palcos e comunidade')}</Link>
-          </div>
           <nav className="hero-socials" aria-label={t('Redes sociais')}>
             {heroSocialLinks.map(link => (
               <Link

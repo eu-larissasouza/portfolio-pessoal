@@ -4,6 +4,20 @@ import { createContext, useContext, useEffect, useState } from 'react'
 const LanguageContext = createContext({ language: 'pt', setLanguage: () => {} })
 const locale = { pt: 'pt-BR', en: 'en', es: 'es' }
 const translations = {
+  'Projetos': ['Projects', 'Proyectos'],
+  'O que eu construí': ['What I’ve built', 'Lo que construí'],
+  'Problema': ['Problem', 'Problema'],
+  'O que eu fiz': ['What I did', 'Lo que hice'],
+  'Conheça o Instituto Joule': ['Meet Instituto Joule', 'Conoce el Instituto Joule'],
+  'Código': ['Code', 'Código'],
+  'Observabilidade': ['Observability', 'Observabilidad'],
+  'Palestra · DevFest São Paulo 2026': ['Talk · DevFest São Paulo 2026', 'Charla · DevFest São Paulo 2026'],
+  'Palestra · TDC São Paulo 2026': ['Talk · TDC São Paulo 2026', 'Charla · TDC São Paulo 2026'],
+  'Código que fala': ['Code that speaks', 'Código que habla'],
+  'Quando um fluxo de reembolso falha, como saber onde olhar e o que merece um alerta?': ['When a refund flow fails, how do you know where to look and what deserves an alert?', 'Cuando falla un flujo de reembolso, ¿cómo saber dónde mirar y qué merece una alerta?'],
+  'Criei a palestra, os slides e uma demo que simula o reembolso antes e depois de separar regra de negócio tratada de falha a investigar.': ['I created the talk, the slides, and a demo that simulates the refund before and after separating handled business rules from failures to investigate.', 'Creé la charla, las diapositivas y una demo que simula el reembolso antes y después de separar la regla de negocio tratada de la falla a investigar.'],
+  'Como entregar uma funcionalidade que atravessa vários serviços em um ecossistema Java de alta escala?': ['How do you ship a feature that spans several services in a high-scale Java ecosystem?', '¿Cómo entregar una funcionalidad que atraviesa varios servicios en un ecosistema Java de gran escala?'],
+  'Criei a palestra, os slides e uma demo sobre Server-Driven UI, programação reativa e o paralelismo com Mono.zip.': ['I created the talk, the slides, and a demo about Server-Driven UI, reactive programming, and parallelism with Mono.zip.', 'Creé la charla, las diapositivas y una demo sobre Server-Driven UI, programación reactiva y paralelismo con Mono.zip.'],
   'São Paulo, Brasil': ['São Paulo, Brazil', 'São Paulo, Brasil'],
   'Atuando com backend em Java, Golang e Kotlin em sistemas de larga escala. Funcionalidades distribuídas com contratos claros, testes automatizados, observabilidade e qualidade.': [
       'Working on backend systems with Java, Go, and Kotlin at scale. Distributed features with clear contracts, automated tests, observability, and quality.',
@@ -30,9 +44,13 @@ const translations = {
     'Shall we build something great together?',
     '¿Construimos algo increíble juntos?'
   ],
-  'Aprecie cada momento da sua jornada.': [
-    'Enjoy every moment of your journey.',
-    'Disfruta cada momento de tu recorrido.'
+  'Aprecie cada momento da': [
+    'Enjoy every moment of',
+    'Disfruta cada momento de'
+  ],
+  'sua jornada.': [
+    'your journey.',
+    'tu recorrido.'
   ],
   'Software Engineer': ['Software Engineer', "Ingeniera de software (Software Engineer)"],
   Atual: ['Present', 'Actualidad'],
@@ -125,10 +143,6 @@ const translations = {
   'Obrigada por passar por aqui': [
     'Thanks for stopping by',
     'Gracias por pasar por aquí'
-  ],
-  'Aprecie cada momento da sua': [
-    'Enjoy every moment of your',
-    'Disfruta cada momento de tu'
   ],
   'Feito com Amor': ['Made with love', 'Hecho con amor'],
   'Voltar ao início': ['Back to top', 'Volver al inicio'],

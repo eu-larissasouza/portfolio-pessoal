@@ -33,7 +33,8 @@ const focusAreas = [
     icon: '/images/lary/jornada-creme.svg',
     color: 'blue',
     description:
-      'Já trabalho com mentoria através da ONG Instituto Joule.'
+      'Já trabalho com mentoria através da ONG Instituto Joule.',
+    link: { href: 'https://institutojoule.org/instituto', label: 'Conheça o Instituto Joule' }
   }
 ]
 
@@ -66,6 +67,11 @@ export default function FocusSection() {
             </span>
             <h3>{t(area.title)}</h3>
             <p>{t(area.description)}</p>
+            {area.link && (
+              <a className="focus-link" href={area.link.href} target="_blank" rel="noreferrer">
+                {t(area.link.label)} ↗
+              </a>
+            )}
           </article>
         ))}
       </div>
