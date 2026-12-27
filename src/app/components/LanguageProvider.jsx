@@ -17,9 +17,9 @@ const translations = {
       'I also volunteer at events to support communities, share what I learn, and bring more people into technology.',
       'También hago voluntariado en eventos para apoyar comunidades, compartir aprendizajes y acercar a más personas a la tecnología.'
     ],
-  'Estou explorando a área de mentoria como meu próximo passo, para apoiar quem está construindo carreira em tecnologia.': [
-      'I’m exploring mentorship as my next step, to support people building a career in technology.',
-      'Estoy explorando la mentoría como próximo paso para apoyar a quienes construyen una carrera en tecnología.'
+  'Já trabalho com mentoria através da ONG Instituto Joule.': [
+      'I currently work as a mentor through the NGO Instituto Joule.',
+      'Ya trabajo como mentora a través de la ONG Instituto Joule.'
     ],
   'Bastidores, tecnologia e conversas sobre construir software e comunidade.': [
     'Behind the scenes, technology, and conversations about building software and community.',
@@ -120,7 +120,6 @@ const translations = {
   'Formação acadêmica': ['Education', 'Formación académica'],
   Áreas: ['Focus areas', 'Áreas'],
   'Onde eu atuo': ['What I do', 'A qué me dedico'],
-  'Próximo passo': ['Next step', 'Próximo paso'],
   'Conecte-se comigo': ['Connect with me', 'Conecta conmigo'],
   'Acompanhe a minha jornada': ['Follow my journey', 'Acompaña mi recorrido'],
   'Obrigada por passar por aqui': [

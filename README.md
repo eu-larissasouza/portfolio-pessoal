@@ -38,7 +38,7 @@ https://github.com/user-attachments/assets/51b85df2-8b8d-4340-81ba-d18c9fb6450c
 | **Trajetória**                     | Experiência profissional e formação                                                                                          |
 | **Palcos e bastidores**            | Palestras, painéis, voluntariado e escrita técnica, em cartões em camadas que se navegam pelas abas coloridas ou pelas setas |
 | **Tecnologia, pessoas e conexões** | Texto sobre aprender junto e criar conexões, com galeria de momentos em eventos                                              |
-| **Áreas**                          | Engenharia backend, palestras, comunidade e mentoria (próximo passo)                                                         |
+| **Áreas**                          | Engenharia backend, palestras, comunidade e mentoria (ONG Instituto Joule)                                                         |
 | **Redes**                          | Instagram, LinkedIn, YouTube, GitHub, e-mail e formulário de contato                                                         |
 
 Detalhes que valem a pena:

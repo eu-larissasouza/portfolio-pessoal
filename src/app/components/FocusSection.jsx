@@ -33,8 +33,7 @@ const focusAreas = [
     icon: '/images/lary/jornada-creme.svg',
     color: 'blue',
     description:
-      'Estou explorando a área de mentoria como meu próximo passo, para apoiar quem está construindo carreira em tecnologia.',
-    next: true
+      'Já trabalho com mentoria através da ONG Instituto Joule.'
   }
 ]
 
@@ -64,7 +63,6 @@ export default function FocusSection() {
             </span>
             <span className="focus-number">
               {area.number}
-              {area.next && <small>{t('Próximo passo')}</small>}
             </span>
             <h3>{t(area.title)}</h3>
             <p>{t(area.description)}</p>
