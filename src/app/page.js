@@ -3,6 +3,7 @@ import Navbar from './components/Navbar'
 import AboutSection from './components/AboutSection'
 import JourneySection from './components/JourneySection'
 import CommunitySection from './components/CommunitySection'
+import ProjectsSection from './components/ProjectsSection'
 import FocusSection from './components/FocusSection'
 import SocialSection from './components/SocialSection'
 import Footer from './components/Footer'
@@ -17,6 +18,7 @@ export default function Home() {
         <AboutSection />
         <JourneySection />
         <CommunitySection />
+        <ProjectsSection />
         <FocusSection />
         <SocialSection />
       </div>

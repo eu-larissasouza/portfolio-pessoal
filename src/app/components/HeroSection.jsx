@@ -32,7 +32,7 @@ const HeroSection = () => {
     <section className="hero" id="inicio" aria-label={t('Apresentação')}>
       <figure className="hero-photo">
         <Image
-          src="/images/lary/lary-hero.jpg"
+          src="/images/lary/lary-capa.jpg"
           alt={t('Lary Souza apresentando uma palestra no palco')}
           fill
           priority

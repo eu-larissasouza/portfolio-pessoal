@@ -53,7 +53,7 @@ Detalhes que valem a pena:
 - [Next.js 13](https://nextjs.org/) (App Router) e [React 18](https://react.dev/)
 - [Tailwind CSS 3](https://tailwindcss.com/), configurado no projeto, com os estilos das seções em CSS próprio (`src/app/globals.css`)
 - [Heroicons](https://heroicons.com/)
-- Fontes do Google Fonts: Archivo Narrow, Lexend, Lexend Deca e JetBrains Mono
+- Fontes do Google Fonts: Plus Jakarta Sans e Fira Code
 - Hospedagem na [Vercel](https://vercel.com/)
 
 ## Identidade visual
@@ -68,7 +68,7 @@ Detalhes que valem a pena:
 | Azul Tela          | `#3B5BFF` | Tech, diagramas e links         |
 | Creme              | `#FFF6E9` | Fundo claro                     |
 
-Tipografia: **Archivo Narrow Bold** nos títulos, **Lexend** no texto, **Lexend Deca** no nome e **JetBrains Mono** em códigos e rótulos.
+Tipografia: **Plus Jakarta Sans** em títulos e texto e **Fira Code** em códigos e rótulos.
 
 ## Como rodar
 
