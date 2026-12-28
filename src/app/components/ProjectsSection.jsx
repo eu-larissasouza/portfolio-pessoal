@@ -54,6 +54,7 @@ export default function ProjectsSection() {
     <section className="section projects-section" id="projetos">
       <p className="eyebrow">{t('Projetos')}</p>
       <h2>{t('O que eu construí')}</h2>
+      {/* TODO: Avaliar um carrossel quando houver mais cases. */}
       <div className="project-grid">
         {projects.map(project => (
           <article className="project-card" key={project.title}>
