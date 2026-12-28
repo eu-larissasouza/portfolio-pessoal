@@ -89,6 +89,7 @@ const translations = {
     ],
   Base: ['Location', 'Ubicación'],
   Foco: ['Focus', 'Enfoque'],
+  'Engenharia backend': ['Backend engineering', 'Ingeniería backend'],
   'Engenharia': ['Engineering', 'Ingeniería'],
   'Backend engineering + Tech community': [
     'Backend engineering + Tech community',
