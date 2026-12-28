@@ -5,11 +5,11 @@ import Image from 'next/image'
 const focusAreas = [
   {
     number: '01',
-    title: 'Engenharia backend',
+    title: 'Engenharia',
     icon: '/images/lary/microsservicos-noite.svg',
     color: 'orange',
     description:
-      'Atuando com backend em Java, Golang e Kotlin em sistemas de larga escala. Funcionalidades distribuídas com contratos claros, testes automatizados, observabilidade e qualidade.'
+      'Meu foco é backend, e também sou desenvolvedora full stack. A experiência com diferentes camadas amplia minha visão de como os sistemas se conectam. Trabalho com Java, Golang e Kotlin em sistemas de larga escala.'
   },
   {
     number: '02',
