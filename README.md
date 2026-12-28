@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://larysouza.vercel.app/"><img alt="Site no ar" src="https://img.shields.io/badge/site-larysouza.vercel.app-6A2BDB?style=flat"></a>
-  <img alt="Next.js 13" src="https://img.shields.io/badge/Next.js-13-17122E?style=flat&logo=nextdotjs">
+  <img alt="Next.js 15" src="https://img.shields.io/badge/Next.js-15-17122E?style=flat&logo=nextdotjs">
   <img alt="React 18" src="https://img.shields.io/badge/React-18-3B5BFF?style=flat&logo=react&logoColor=white">
   <img alt="Tailwind CSS 3" src="https://img.shields.io/badge/Tailwind_CSS-3-E8338C?style=flat&logo=tailwindcss&logoColor=white">
   <img alt="Licença MIT" src="https://img.shields.io/badge/licença-MIT-F5873B?style=flat">
@@ -44,14 +44,14 @@ https://github.com/user-attachments/assets/51b85df2-8b8d-4340-81ba-d18c9fb6450c
 
 Detalhes que valem a pena:
 
-- Tema claro e escuro. O site respeita a preferência do sistema e guarda a escolha no navegador.
+- Tema claro e escuro. O escuro é o padrão, e a escolha de cada pessoa fica salva no navegador.
 - Layout responsivo para desktop, tablet e celular.
 - Botão de voltar ao topo.
 - Animações reduzidas para quem usa `prefers-reduced-motion`.
 
 ## Tecnologias
 
-- [Next.js 13](https://nextjs.org/) (App Router) e [React 18](https://react.dev/)
+- [Next.js 15](https://nextjs.org/) (App Router) e [React 18](https://react.dev/)
 - [Tailwind CSS 3](https://tailwindcss.com/), configurado no projeto, com os estilos das seções em CSS próprio (`src/app/globals.css`)
 - [Heroicons](https://heroicons.com/)
 - Fontes do Google Fonts: Plus Jakarta Sans e Fira Code
