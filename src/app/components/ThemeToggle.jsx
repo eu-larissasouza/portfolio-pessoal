@@ -5,7 +5,7 @@ import { MoonIcon, SunIcon } from '@heroicons/react/24/outline'
 import { useLanguage } from './LanguageProvider'
 
 export default function ThemeToggle() {
-  const [mode, setMode] = useState('light')
+  const [mode, setMode] = useState('dark')
   const { language } = useLanguage()
   const modeLabel = language === 'en' ? (mode === 'dark' ? 'light' : 'dark') : language === 'es' ? (mode === 'dark' ? 'claro' : 'oscuro') : (mode === 'dark' ? 'claro' : 'escuro')
 
@@ -14,11 +14,7 @@ export default function ThemeToggle() {
     try {
       savedMode = window.localStorage.getItem('lary-theme')
     } catch {}
-    const initialMode =
-      savedMode ||
-      (window.matchMedia('(prefers-color-scheme: dark)').matches
-        ? 'dark'
-        : 'light')
+    const initialMode = savedMode === 'light' ? 'light' : 'dark'
     document.documentElement.dataset.theme = initialMode
     setMode(initialMode)
   }, [])

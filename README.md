@@ -44,7 +44,7 @@ https://github.com/user-attachments/assets/51b85df2-8b8d-4340-81ba-d18c9fb6450c
 
 Detalhes que valem a pena:
 
-- Tema claro e escuro. O site respeita a preferência do sistema e guarda a escolha no navegador.
+- Tema claro e escuro. O escuro é o padrão, e a escolha de cada pessoa fica salva no navegador.
 - Layout responsivo para desktop, tablet e celular.
 - Botão de voltar ao topo.
 - Animações reduzidas para quem usa `prefers-reduced-motion`.
