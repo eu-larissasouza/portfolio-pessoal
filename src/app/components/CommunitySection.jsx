@@ -58,7 +58,7 @@ const moments = [
     image: '/images/lary/TDCSP2026_palestra.jpg',
     alt: 'Lary Souza participando do painel no TDC São Paulo 2026',
     links: [{ label: 'Ver o projeto', href: '#projeto-tdc' }],
-    color: 'blue'
+    color: 'purple'
   },
   {
     title: 'TDC São Paulo 2025',
@@ -97,7 +97,7 @@ const moments = [
         href: 'https://www.linkedin.com/feed/update/urn:li:activity:7316176871044341762/'
       }
     ],
-    color: 'purple'
+    color: 'yellow'
   },
   {
     title: 'COMPWEEK · UNASP 2024',
@@ -129,7 +129,7 @@ const moments = [
         href: 'https://www.linkedin.com/in/italogabrielcs/'
       }
     ],
-    color: 'pink'
+    color: 'orange'
   },
   {
     title: 'Campus Party 16 · CPBR16',
@@ -153,7 +153,7 @@ const moments = [
         href: 'https://www.linkedin.com/feed/update/urn:li:activity:7217185799648251904/'
       }
     ],
-    color: 'yellow'
+    color: 'pink'
   }
 ]
 
