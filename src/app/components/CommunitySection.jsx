@@ -155,6 +155,7 @@ const eventPhotos = [
 export default function CommunitySection() {
   const t = useTranslate()
   const [active, setActive] = useState(0)
+  const [expanded, setExpanded] = useState(false)
   const activeMomentRef = useRef(null)
   const shouldScrollToMomentRef = useRef(false)
 
@@ -214,6 +215,7 @@ export default function CommunitySection() {
     if (index === active) return
 
     shouldScrollToMomentRef.current = true
+    setExpanded(false)
     setActive(index)
   }
 
@@ -225,7 +227,7 @@ export default function CommunitySection() {
     <>
       <section className="section stages-section" id="palestras">
         <p className="eyebrow">{t('Palcos e bastidores')}</p>
-        <h2>{t('Lugares por onde passei')}</h2>
+        <h2>{t('Onde compartilho e aprendo')}</h2>
         <p className="stages-lede">
           {t(
             'Selecione um evento para explorar fotos, materiais e registros disponíveis.'
@@ -260,7 +262,7 @@ export default function CommunitySection() {
                   <small>{t(item.year)}</small>
                 </button>
                 {isActive && (
-                  <div className="event-body">
+                  <div className={`event-body${expanded ? ' is-expanded' : ''}`}>
                     <div className="event-copy" ref={activeMomentRef}>
                       <p className="event-kicker">
                         {item.title} <span>{item.year}</span>
@@ -274,6 +276,14 @@ export default function CommunitySection() {
                           <li key={topic}>{t(topic)}</li>
                         ))}
                       </ul>
+                      <button
+                        type="button"
+                        className="event-more"
+                        aria-expanded={expanded}
+                        onClick={() => setExpanded(!expanded)}
+                      >
+                        {t(expanded ? 'Ver menos' : 'Ver mais')}
+                      </button>
                       {item.links && (
                         <div>
                           <p className="event-links-label">

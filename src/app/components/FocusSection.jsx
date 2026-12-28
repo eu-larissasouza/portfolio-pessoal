@@ -9,7 +9,7 @@ const focusAreas = [
     icon: '/images/lary/microsservicos-noite.svg',
     color: 'orange',
     description:
-      'Meu foco é backend, e também sou desenvolvedora full stack. A experiência com diferentes camadas amplia minha visão de como os sistemas se conectam. Trabalho com Java, Golang e Kotlin em sistemas de larga escala.'
+      'Foco em backend com Java, Go e Kotlin em sistemas de larga escala, com experiência full stack.'
   },
   {
     number: '02',
@@ -33,7 +33,7 @@ const focusAreas = [
     icon: '/images/lary/jornada-creme.svg',
     color: 'blue',
     description:
-      'Já trabalho com mentoria através da ONG Instituto Joule.',
+      'Estou explorando a mentoria por meio do Instituto Joule.',
     link: { href: 'https://institutojoule.org/instituto', label: 'Conheça o Instituto Joule' }
   }
 ]

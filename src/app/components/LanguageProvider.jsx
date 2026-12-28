@@ -4,6 +4,11 @@ import { createContext, useContext, useEffect, useState } from 'react'
 const LanguageContext = createContext({ language: 'pt', setLanguage: () => {} })
 const locale = { pt: 'pt-BR', en: 'en', es: 'es' }
 const translations = {
+  'Ver menos': ['See less', 'Ver menos'],
+  'Ver mais': ['See more', 'Ver más'],
+  'Foco em backend com Java, Go e Kotlin em sistemas de larga escala, com experiência full stack.': ['Backend focus with Java, Go, and Kotlin in large-scale systems, with full stack experience.', 'Foco en backend con Java, Go y Kotlin en sistemas a gran escala, con experiencia full stack.'],
+  'Estou explorando a mentoria por meio do Instituto Joule.': ['I’m exploring mentorship through Instituto Joule.', 'Estoy explorando la mentoría por medio del Instituto Joule.'],
+  'Onde compartilho e aprendo': ['Where I share and learn', 'Donde comparto y aprendo'],
   'Projetos': ['Projects', 'Proyectos'],
   'O que eu construí': ['What I’ve built', 'Lo que construí'],
   'Problema': ['Problem', 'Problema'],
@@ -22,10 +27,6 @@ const translations = {
   'Como entregar uma funcionalidade que atravessa vários serviços em um ecossistema Java de alta escala?': ['How do you ship a feature that spans several services in a high-scale Java ecosystem?', '¿Cómo entregar una funcionalidad que atraviesa varios servicios en un ecosistema Java de gran escala?'],
   'Criei a palestra, os slides e uma demo sobre Server-Driven UI, programação reativa e o paralelismo com Mono.zip.': ['I created the talk, the slides, and a demo about Server-Driven UI, reactive programming, and parallelism with Mono.zip.', 'Creé la charla, las diapositivas y una demo sobre Server-Driven UI, programación reactiva y paralelismo con Mono.zip.'],
   'São Paulo, Brasil': ['São Paulo, Brazil', 'São Paulo, Brasil'],
-  'Meu foco é backend, e também sou desenvolvedora full stack. A experiência com diferentes camadas amplia minha visão de como os sistemas se conectam. Trabalho com Java, Golang e Kotlin em sistemas de larga escala.': [
-      'My focus is backend, and I’m also a full-stack developer. Working across layers gives me a broader view of how systems fit together. I work with Java, Go, and Kotlin in large-scale systems.',
-      'Mi foco es backend y también soy desarrolladora full stack. Trabajar en distintas capas amplía mi visión de cómo se conectan los sistemas. Trabajo con Java, Go y Kotlin en sistemas de gran escala.'
-    ],
   'Conteúdo técnico e de carreira em conferências e eventos universitários, de arquitetura Java a inclusão e acessibilidade.': [
       'Technical and career content at conferences and university events, from Java architecture to inclusion and accessibility.',
       'Contenido técnico y de carrera en conferencias y eventos universitarios, desde arquitectura Java hasta inclusión y accesibilidad.'
@@ -33,10 +34,6 @@ const translations = {
   'Também me voluntario para contribuir com comunidades em eventos, compartilhar aprendizados e aproximar mais pessoas da tecnologia.': [
       'I also volunteer at events to support communities, share what I learn, and bring more people into technology.',
       'También hago voluntariado en eventos para apoyar comunidades, compartir aprendizajes y acercar a más personas a la tecnología.'
-    ],
-  'Já trabalho com mentoria através da ONG Instituto Joule.': [
-      'I currently work as a mentor through the NGO Instituto Joule.',
-      'Ya trabajo como mentora a través de la ONG Instituto Joule.'
     ],
   'Bastidores, tecnologia e conversas sobre construir software e comunidade.': [
     'Behind the scenes, technology, and conversations about building software and community.',
@@ -150,10 +147,6 @@ const translations = {
   ],
   'Feito com Amor': ['Made with love', 'Hecho con amor'],
   'Voltar ao início': ['Back to top', 'Volver al inicio'],
-  'Lugares por onde passei': [
-    'Places I’ve been',
-    'Lugares por los que he pasado'
-  ],
   'Palcos e bastidores': [
     'Talks and behind the scenes',
     'Charlas y detrás de escena'

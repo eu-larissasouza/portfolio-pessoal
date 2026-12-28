@@ -1736,3 +1736,12 @@ img {
 .hero .hero-lead strong,
 .hero .hero-lead { color: #b9b2d0; font-weight: 400; }
 .hero .hero-role { color: #fff6e9; text-transform: none; letter-spacing: 0; font-size: 1rem; font-weight: 500; }
+
+.event-card .event-role { background: var(--night); border-color: var(--night); color: #fff6e9; font: 700 0.9rem var(--font-body); }
+.event-more { display: none; }
+@media (max-width: 820px) {
+  .event-body .event-media { order: -1; }
+  .event-body:not(.is-expanded) .event-description,
+  .event-body:not(.is-expanded) .topic-list { display: none; }
+  .event-more { display: inline-flex; min-height: 44px; align-items: center; padding: 0; border: 0; background: none; color: inherit; font: 700 0.95rem var(--font-body); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+}
