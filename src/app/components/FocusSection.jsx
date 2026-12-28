@@ -5,11 +5,11 @@ import Image from 'next/image'
 const focusAreas = [
   {
     number: '01',
-    title: 'Engenharia backend',
+    title: 'Engenharia',
     icon: '/images/lary/microsservicos-noite.svg',
     color: 'orange',
     description:
-      'Atuando com backend em Java, Golang e Kotlin em sistemas de larga escala. Funcionalidades distribuídas com contratos claros, testes automatizados, observabilidade e qualidade.'
+      'Foco em backend com Java, Go e Kotlin em sistemas de larga escala, com experiência full stack.'
   },
   {
     number: '02',
@@ -33,7 +33,8 @@ const focusAreas = [
     icon: '/images/lary/jornada-creme.svg',
     color: 'blue',
     description:
-      'Já trabalho com mentoria através da ONG Instituto Joule.'
+      'Estou explorando a mentoria por meio do Instituto Joule.',
+    link: { href: 'https://institutojoule.org/instituto', label: 'Conheça o Instituto Joule' }
   }
 ]
 
@@ -66,6 +67,11 @@ export default function FocusSection() {
             </span>
             <h3>{t(area.title)}</h3>
             <p>{t(area.description)}</p>
+            {area.link && (
+              <a className="focus-link" href={area.link.href} target="_blank" rel="noreferrer">
+                {t(area.link.label)} ↗
+              </a>
+            )}
           </article>
         ))}
       </div>

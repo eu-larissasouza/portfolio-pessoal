@@ -10,11 +10,11 @@ import LanguageToggle from './LanguageToggle'
 import { useLanguage } from './LanguageProvider'
 
 const labels = {
-  pt: ['Sobre', 'Trajetória', 'Palcos + comunidade', 'Áreas', 'Conecte-se comigo'],
-  en: ['About', 'Experience', 'Talks + community', 'Focus areas', 'Connect with me'],
-  es: ['Sobre mí', 'Trayectoria', 'Charlas + comunidad', 'Áreas', 'Conecta conmigo']
+  pt: ['Sobre', 'Trajetória', 'Projetos', 'Palcos + comunidade', 'Áreas', 'Conecte-se comigo'],
+  en: ['About', 'Experience', 'Projects', 'Talks + community', 'Focus areas', 'Connect with me'],
+  es: ['Sobre mí', 'Trayectoria', 'Proyectos', 'Charlas + comunidad', 'Áreas', 'Conecta conmigo']
 }
-const paths = ['#sobre', '#trajetoria', '#palestras', '#areas', '#redes']
+const paths = ['#sobre', '#trajetoria', '#projetos', '#palestras', '#areas', '#redes']
 
 export default function Navbar() {
   const [navbarOpen, setNavbarOpen] = useState(false)

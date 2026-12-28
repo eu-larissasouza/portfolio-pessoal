@@ -11,22 +11,40 @@ const moments = [
     title: 'DEV.to',
     year: 'Construção contínua',
     role: 'Escrita técnica · Engenharia de software',
-    heading: 'Compartilhar aprendizados também faz parte da jornada',
+    heading: 'Cases, experiências e aprendizados técnicos',
     summary:
-      'Um espaço para compartilhar aprendizados e experiências em tecnologia.',
+      'Um espaço em construção para aprofundar os temas que levo às palestras.',
     description:
-      'Ainda estou preparando os primeiros artigos. A ideia é publicar mensalmente e também sempre que surgir algo bacana para compartilhar.',
-    topics: ['Escrita técnica', 'Engenharia de software', 'Comunidade'],
+      'Quero compartilhar versões mais técnicas dos cases, experiências relevantes para a comunidade e dicas ou aprendizados de livros técnicos.',
+    topics: ['Cases de palestras', 'Experiências técnicas', 'Livros técnicos'],
     image: '/images/lary/setup-devto.jpg',
     alt: 'Meu setup de trabalho com notebook, teclado e iluminação roxa',
     imageCaption: 'Meu espaço de escrita',
     links: [
       {
-        label: 'Acessar perfil',
+        label: 'Ler artigo',
+        href: 'https://dev.to/larysouza/uma-feature-quatro-microsservicos-o-que-um-bug-com-monozip-me-ensinou-sobre-autonomia-e-33a5'
+      },
+      {
+        label: 'Ver perfil no DEV.to',
         href: 'https://dev.to/larysouza'
       }
     ],
-    color: 'purple'
+    color: 'orange'
+  },
+  {
+    title: 'DevFest São Paulo 2026',
+    year: 'Novembro de 2026',
+    role: 'Palestrante',
+    heading: 'Código que fala',
+    summary: 'GDG Cloud São Paulo · FIAP Paulista',
+    description:
+      'Falei sobre observabilidade na prática, sem jargão e sem depender de ferramenta, a partir de um caso de falha em um fluxo de reembolso.',
+    topics: ['Observabilidade', 'Logs', 'Métricas', 'Alertas'],
+    image: '/images/lary/devfest2026-palestra.jpg',
+    alt: 'Lary Souza palestrando no DevFest São Paulo 2026',
+    links: [{ label: 'Ver o projeto', href: '#projeto-devfest' }],
+    color: 'pink'
   },
   {
     title: 'TDC São Paulo 2026',
@@ -34,38 +52,23 @@ const moments = [
     role: 'Palestrante | Painelista',
     heading: 'Uma feature, quatro microsserviços',
     summary: 'Trilha Arquitetura Java · The Developer’s Conference',
-    description: 'Compartilhei aprendizados de uma feature que atravessa quatro microsserviços, com Server-Driven UI, programação reativa e um bug real de Mono.zip() num fan-out de sete fontes de dados. Também integrei o painel “Arquitetura Java em Tempos de IA: fundamentos, contexto e decisões que ainda importam”. Entre palestras, revi pessoas queridas e fiz novas conexões.',
+    description:
+      'Além da palestra, integrei o painel “Arquitetura Java em Tempos de IA: fundamentos, contexto e decisões que ainda importam”. Entre palestras, revi pessoas queridas e fiz novas conexões.',
     topics: ['SDUI', 'Java', 'Programação reativa', 'Feature flag'],
     image: '/images/lary/TDCSP2026_palestra.jpg',
     alt: 'Lary Souza participando do painel no TDC São Paulo 2026',
-    links: [
-      {
-        label: 'Slides',
-        href: 'https://eu-larissasouza.github.io/tdc2026-uma-feature-4-microsservicos/'
-      },
-      {
-        label: 'Demo interativa',
-        href: 'https://eu-larissasouza.github.io/tdc2026-uma-feature-4-microsservicos/demo-mono-zip'
-      },
-      {
-        label: 'Repositório',
-        href: 'https://github.com/eu-larissasouza/tdc2026-uma-feature-4-microsservicos'
-      }
-      /*{
-        label: 'Artigo Técnico',
-        href: 'https://github.com/eu-larissasouza/tdc2026-uma-feature-4-microsservicos'
-      }*/
-    ],
-    color: 'orange'
+    links: [{ label: 'Ver o projeto', href: '#projeto-tdc' }],
+    color: 'purple'
   },
   {
     title: 'TDC São Paulo 2025',
     year: 'Setembro de 2025',
     role: 'Painelista',
-    heading: 'Além da sala de aula: como a comunidade tech transforma a jornada universitária',
+    heading:
+      'Além da sala de aula: como a comunidade tech transforma a jornada universitária',
     summary: 'Community Lounge · The Developer’s Conference',
     description:
-      'Participei do painel “Além da Sala de Aula: Como a Comunidade Tech Transforma a Jornada Universitária”, no Community Lounge do TDC São Paulo 2025.',
+      'Conversei sobre como as comunidades tech podem apoiar a jornada de estudantes universitários.',
     topics: ['Comunidade tech', 'Universidade', 'Carreira'],
     image: '/images/lary/TDC2025-Painel.jpg',
     alt: 'Lary Souza participando do painel no TDC São Paulo 2025',
@@ -94,7 +97,7 @@ const moments = [
         href: 'https://www.linkedin.com/feed/update/urn:li:activity:7316176871044341762/'
       }
     ],
-    color: 'purple'
+    color: 'yellow'
   },
   {
     title: 'COMPWEEK · UNASP 2024',
@@ -104,7 +107,7 @@ const moments = [
     summary:
       'O papel de quem desenvolve na criação de tecnologia mais inclusiva.',
     description:
-      'Na Semana da Computação do Centro Universitário Adventista de São Paulo, falei sobre como profissionais de tecnologia podem criar soluções que promovam inclusão e acessibilidade, inclusive para pessoas com deficiências auditivas ou visuais. Depois da palestra, estudantes me procuraram para conversar sobre um projeto de inclusão na faculdade. Essa troca foi a melhor motivação para atravessar o nervosismo de subir ao palco.',
+      'Falei sobre como criar soluções mais inclusivas e acessíveis, inclusive para pessoas com deficiências auditivas ou visuais. Depois da palestra, estudantes me procuraram para conversar sobre um projeto de inclusão na faculdade.',
     topics: ['Inclusão', 'Acessibilidade', 'Carreira'],
     image: '/images/lary/Compweek-Palestra.png',
     alt: 'Lary Souza palestrando na COMPWEEK 2024',
@@ -126,7 +129,7 @@ const moments = [
         href: 'https://www.linkedin.com/in/italogabrielcs/'
       }
     ],
-    color: 'pink'
+    color: 'orange'
   },
   {
     title: 'Campus Party 16 · CPBR16',
@@ -150,7 +153,7 @@ const moments = [
         href: 'https://www.linkedin.com/feed/update/urn:li:activity:7217185799648251904/'
       }
     ],
-    color: 'yellow'
+    color: 'pink'
   }
 ]
 
@@ -180,6 +183,7 @@ const eventPhotos = [
 export default function CommunitySection() {
   const t = useTranslate()
   const [active, setActive] = useState(0)
+  const [expanded, setExpanded] = useState(false)
   const activeMomentRef = useRef(null)
   const shouldScrollToMomentRef = useRef(false)
 
@@ -239,6 +243,7 @@ export default function CommunitySection() {
     if (index === active) return
 
     shouldScrollToMomentRef.current = true
+    setExpanded(false)
     setActive(index)
   }
 
@@ -250,8 +255,12 @@ export default function CommunitySection() {
     <>
       <section className="section stages-section" id="palestras">
         <p className="eyebrow">{t('Palcos e bastidores')}</p>
-        <h2>{t('Lugares por onde passei')}</h2>
-        <p className="stages-lede">{t('Selecione um evento para explorar fotos, materiais e registros disponíveis.')}</p>
+        <h2>{t('Onde compartilho e aprendo')}</h2>
+        <p className="stages-lede">
+          {t(
+            'Selecione um evento para explorar fotos, materiais e registros disponíveis.'
+          )}
+        </p>
         <div
           className="event-stack"
           style={{ '--event-count': moments.length }}
@@ -281,7 +290,7 @@ export default function CommunitySection() {
                   <small>{t(item.year)}</small>
                 </button>
                 {isActive && (
-                  <div className="event-body">
+                  <div className={`event-body${expanded ? ' is-expanded' : ''}`}>
                     <div className="event-copy" ref={activeMomentRef}>
                       <p className="event-kicker">
                         {item.title} <span>{item.year}</span>
@@ -295,6 +304,14 @@ export default function CommunitySection() {
                           <li key={topic}>{t(topic)}</li>
                         ))}
                       </ul>
+                      <button
+                        type="button"
+                        className="event-more"
+                        aria-expanded={expanded}
+                        onClick={() => setExpanded(!expanded)}
+                      >
+                        {t(expanded ? 'Ver menos' : 'Ver mais')}
+                      </button>
                       {item.links && (
                         <div>
                           <p className="event-links-label">
@@ -306,10 +323,10 @@ export default function CommunitySection() {
                                 className="button button-primary"
                                 key={link.label}
                                 href={link.href}
-                                target="_blank"
+                                target={link.href.startsWith('#') ? undefined : '_blank'}
                                 rel="noreferrer"
                               >
-                                {link.label}
+                                {t(link.label)}
                               </a>
                             ))}
                           </div>
@@ -346,7 +363,9 @@ export default function CommunitySection() {
                           <PhotoIcon aria-hidden="true" />
                         )}
                         <figcaption>
-                          <span>{t(item.visualCaption || 'Registro visual')}</span>
+                          <span>
+                            {t(item.visualCaption || 'Registro visual')}
+                          </span>
                           <strong>{item.title}</strong>
                         </figcaption>
                       </figure>
@@ -388,16 +407,22 @@ export default function CommunitySection() {
       >
         <div className="events-intro">
           <div className="events-intro-copy">
-            <p className="eyebrow">{t('Tecnologia, pessoas e conexões')}</p>
+            <p className="eyebrow">{t('Bastidores e comunidade')}</p>
             <h2 id="events-title">
-              {t('Aprender junto, criar conexões que permanecem.')}
+              {t('Conexões que seguem depois do evento.')}
             </h2>
-            <p className="events-lede">{t('Em eventos, aprendo nas palestras e também nas conversas entre uma sessão e outra. Conheço pessoas novas, reencontro quem já faz parte da minha trajetória e troco experiências com profissionais que admiro. Cada encontro amplia meu olhar sobre tecnologia e comunidade, e geram conexões que vão muito além de um evento.')}</p>
+            <p className="events-lede">
+              {t(
+                'Entre uma palestra e outra, conheço pessoas novas, reencontro quem já faz parte da minha trajetória e troco experiências. Esses encontros ampliam meu olhar sobre tecnologia e comunidade.'
+              )}
+            </p>
           </div>
           <figure className="events-notebook">
             <Image
               src="/images/lary/computer-illustration.png"
-              alt={t('Ilustração de um notebook com código e uma xícara de café')}
+              alt={t(
+                'Ilustração de um notebook com código e uma xícara de café'
+              )}
               width={439}
               height={285}
               sizes="(max-width: 820px) 80vw, 30vw"

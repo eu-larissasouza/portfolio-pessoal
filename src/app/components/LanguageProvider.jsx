@@ -4,11 +4,46 @@ import { createContext, useContext, useEffect, useState } from 'react'
 const LanguageContext = createContext({ language: 'pt', setLanguage: () => {} })
 const locale = { pt: 'pt-BR', en: 'en', es: 'es' }
 const translations = {
+  'Ver o projeto': ['See the project', 'Ver el proyecto'],
+  'Novembro de 2026': ['November 2026', 'Noviembre de 2026'],
+  'Setembro de 2026': ['September 2026', 'Septiembre de 2026'],
+  'Palestrante | Painelista': ['Speaker | Panelist', 'Ponente | Panelista'],
+  'GDG Cloud São Paulo · FIAP Paulista': ['GDG Cloud São Paulo · FIAP Paulista', 'GDG Cloud São Paulo · FIAP Paulista'],
+  'Trilha Arquitetura Java · The Developer’s Conference': ['Java Architecture track · The Developer’s Conference', 'Track de Arquitectura Java · The Developer’s Conference'],
+  'Logs': ['Logs', 'Logs'],
+  'Métricas': ['Metrics', 'Métricas'],
+  'Alertas': ['Alerts', 'Alertas'],
+  'SDUI': ['SDUI', 'SDUI'],
+  'Java': ['Java', 'Java'],
+  'DevFest São Paulo 2026': ['DevFest São Paulo 2026', 'DevFest São Paulo 2026'],
+  'TDC São Paulo 2026': ['TDC São Paulo 2026', 'TDC São Paulo 2026'],
+  'Lary Souza palestrando no DevFest São Paulo 2026': ['Lary Souza speaking at DevFest São Paulo 2026', 'Lary Souza dando una charla en DevFest São Paulo 2026'],
+  'Lary Souza participando do painel no TDC São Paulo 2026': ['Lary Souza on a panel at TDC São Paulo 2026', 'Lary Souza participando en el panel de TDC São Paulo 2026'],
+  'Falei sobre observabilidade na prática, sem jargão e sem depender de ferramenta, a partir de um caso de falha em um fluxo de reembolso.': ['I spoke about practical observability, without jargon or tool lock-in, starting from a failure case in a refund flow.', 'Hablé sobre observabilidad en la práctica, sin jerga y sin depender de herramientas, a partir de un caso de falla en un flujo de reembolso.'],
+  'Além da palestra, integrei o painel “Arquitetura Java em Tempos de IA: fundamentos, contexto e decisões que ainda importam”. Entre palestras, revi pessoas queridas e fiz novas conexões.': ['Besides my talk, I joined the panel “Java Architecture in the AI Era: fundamentals, context, and decisions that still matter”. Between sessions, I caught up with dear people and made new connections.', 'Además de la charla, participé en el panel “Arquitectura Java en tiempos de IA: fundamentos, contexto y decisiones que aún importan”. Entre charlas, me reencontré con personas queridas e hice nuevas conexiones.'],
+  'Ver menos': ['See less', 'Ver menos'],
+  'Ver mais': ['See more', 'Ver más'],
+  'Foco em backend com Java, Go e Kotlin em sistemas de larga escala, com experiência full stack.': ['Backend focus with Java, Go, and Kotlin in large-scale systems, with full stack experience.', 'Foco en backend con Java, Go y Kotlin en sistemas a gran escala, con experiencia full stack.'],
+  'Estou explorando a mentoria por meio do Instituto Joule.': ['I’m exploring mentorship through Instituto Joule.', 'Estoy explorando la mentoría por medio del Instituto Joule.'],
+  'Onde compartilho e aprendo': ['Where I share and learn', 'Donde comparto y aprendo'],
+  'Projetos': ['Projects', 'Proyectos'],
+  'O que eu construí': ['What I’ve built', 'Lo que construí'],
+  'Problema': ['Problem', 'Problema'],
+  'O que eu fiz': ['What I did', 'Lo que hice'],
+  'Conheça o Instituto Joule': ['Meet Instituto Joule', 'Conoce el Instituto Joule'],
+  'Código': ['Code', 'Código'],
+  'Observabilidade': ['Observability', 'Observabilidad'],
+  'Palestra · DevFest São Paulo 2026': ['Talk · DevFest São Paulo 2026', 'Charla · DevFest São Paulo 2026'],
+  'Palestra · TDC São Paulo 2026': ['Talk · TDC São Paulo 2026', 'Charla · TDC São Paulo 2026'],
+  'Código que fala': ['Code that speaks', 'Código que habla'],
+  'Como aplicar observabilidade para entender o que acontece em produção, sem depender de uma ferramenta específica?': [
+    'How can observability help us understand what is happening in production without relying on a specific tool?',
+    '¿Cómo aplicar la observabilidad para entender lo que ocurre en producción sin depender de una herramienta específica?'
+  ],
+  'Criei a palestra, os slides e uma demo que simula o reembolso antes e depois de separar regra de negócio tratada de falha a investigar.': ['I created the talk, the slides, and a demo that simulates the refund before and after separating handled business rules from failures to investigate.', 'Creé la charla, las diapositivas y una demo que simula el reembolso antes y después de separar la regla de negocio tratada de la falla a investigar.'],
+  'Como entregar uma funcionalidade que atravessa vários serviços em um ecossistema Java de alta escala?': ['How do you ship a feature that spans several services in a high-scale Java ecosystem?', '¿Cómo entregar una funcionalidad que atraviesa varios servicios en un ecosistema Java de gran escala?'],
+  'Criei a palestra, os slides e uma demo sobre Server-Driven UI, programação reativa e o paralelismo com Mono.zip.': ['I created the talk, the slides, and a demo about Server-Driven UI, reactive programming, and parallelism with Mono.zip.', 'Creé la charla, las diapositivas y una demo sobre Server-Driven UI, programación reactiva y paralelismo con Mono.zip.'],
   'São Paulo, Brasil': ['São Paulo, Brazil', 'São Paulo, Brasil'],
-  'Atuando com backend em Java, Golang e Kotlin em sistemas de larga escala. Funcionalidades distribuídas com contratos claros, testes automatizados, observabilidade e qualidade.': [
-      'Working on backend systems with Java, Go, and Kotlin at scale. Distributed features with clear contracts, automated tests, observability, and quality.',
-      'Trabajo en sistemas backend con Java, Go y Kotlin a gran escala. Funcionalidades distribuidas con contratos claros, pruebas automatizadas, observabilidad y calidad.'
-    ],
   'Conteúdo técnico e de carreira em conferências e eventos universitários, de arquitetura Java a inclusão e acessibilidade.': [
       'Technical and career content at conferences and university events, from Java architecture to inclusion and accessibility.',
       'Contenido técnico y de carrera en conferencias y eventos universitarios, desde arquitectura Java hasta inclusión y accesibilidad.'
@@ -16,10 +51,6 @@ const translations = {
   'Também me voluntario para contribuir com comunidades em eventos, compartilhar aprendizados e aproximar mais pessoas da tecnologia.': [
       'I also volunteer at events to support communities, share what I learn, and bring more people into technology.',
       'También hago voluntariado en eventos para apoyar comunidades, compartir aprendizajes y acercar a más personas a la tecnología.'
-    ],
-  'Já trabalho com mentoria através da ONG Instituto Joule.': [
-      'I currently work as a mentor through the NGO Instituto Joule.',
-      'Ya trabajo como mentora a través de la ONG Instituto Joule.'
     ],
   'Bastidores, tecnologia e conversas sobre construir software e comunidade.': [
     'Behind the scenes, technology, and conversations about building software and community.',
@@ -30,9 +61,13 @@ const translations = {
     'Shall we build something great together?',
     '¿Construimos algo increíble juntos?'
   ],
-  'Aprecie cada momento da sua jornada.': [
-    'Enjoy every moment of your journey.',
-    'Disfruta cada momento de tu recorrido.'
+  'Aprecie cada momento da': [
+    'Enjoy every moment of',
+    'Disfruta cada momento de'
+  ],
+  'sua jornada.': [
+    'your journey.',
+    'tu recorrido.'
   ],
   'Software Engineer': ['Software Engineer', "Ingeniera de software (Software Engineer)"],
   Atual: ['Present', 'Actualidad'],
@@ -69,6 +104,7 @@ const translations = {
   Base: ['Location', 'Ubicación'],
   Foco: ['Focus', 'Enfoque'],
   'Engenharia backend': ['Backend engineering', 'Ingeniería backend'],
+  'Engenharia': ['Engineering', 'Ingeniería'],
   'Backend engineering + Tech community': [
     'Backend engineering + Tech community',
     'Backend engineering + Tech community'
@@ -126,16 +162,8 @@ const translations = {
     'Thanks for stopping by',
     'Gracias por pasar por aquí'
   ],
-  'Aprecie cada momento da sua': [
-    'Enjoy every moment of your',
-    'Disfruta cada momento de tu'
-  ],
   'Feito com Amor': ['Made with love', 'Hecho con amor'],
   'Voltar ao início': ['Back to top', 'Volver al inicio'],
-  'Lugares por onde passei': [
-    'Places I’ve been',
-    'Lugares por los que he pasado'
-  ],
   'Palcos e bastidores': [
     'Talks and behind the scenes',
     'Charlas y detrás de escena'
@@ -249,17 +277,17 @@ const translations = {
   'Momento anterior': ['Previous event', 'Evento anterior'],
   'Próximo momento': ['Next event', 'Próximo evento'],
   Temas: ['Topics', 'Temas'],
-  'Tecnologia, pessoas e conexões': [
-    'Technology, people, and connections',
-    'Tecnología, personas y conexiones'
+  'Bastidores e comunidade': [
+    'Behind the scenes and community',
+    'Detrás de escena y comunidad'
   ],
-  'Aprender junto, criar conexões que permanecem.': [
-    'Learning together and building lasting connections.',
-    'Aprender juntos y crear conexiones duraderas.'
+  'Conexões que seguem depois do evento.': [
+    'Connections that continue beyond the event.',
+    'Conexiones que continúan después del evento.'
   ],
-  'Em eventos, aprendo nas palestras e também nas conversas entre uma sessão e outra. Conheço pessoas novas, reencontro quem já faz parte da minha trajetória e troco experiências com profissionais que admiro. Cada encontro amplia meu olhar sobre tecnologia e comunidade, e geram conexões que vão muito além de um evento.': [
-      'At events, I learn from the talks and from the conversations between sessions. I meet new people, reconnect with those already in my life, and exchange ideas with professionals I admire. Every gathering broadens my view of technology and community and creates connections that last beyond the event.',
-      'En los eventos, aprendo en las charlas y también en las conversaciones entre sesiones. Conozco gente nueva, me reencuentro con quienes ya forman parte de mi recorrido e intercambio experiencias con profesionales que admiro. Cada encuentro amplía mi mirada sobre tecnología y comunidad y crea vínculos que van más allá del evento.'
+  'Entre uma palestra e outra, conheço pessoas novas, reencontro quem já faz parte da minha trajetória e troco experiências. Esses encontros ampliam meu olhar sobre tecnologia e comunidade.': [
+      'Between talks, I meet new people, reconnect with people already in my journey, and exchange experiences. These encounters broaden my perspective on technology and community.',
+      'Entre charlas, conozco personas nuevas, me reencuentro con quienes ya forman parte de mi recorrido e intercambio experiencias. Estos encuentros amplían mi mirada sobre tecnología y comunidad.'
     ],
   'Ilustração de um notebook com código e uma xícara de café': [
     'Illustration of a laptop with code and a cup of coffee',
@@ -271,41 +299,36 @@ const translations = {
   ],
   'Registro visual': ['Photo highlight', 'Registro visual'],
   'Ver momento:': ['View event:', 'Ver evento:'],
+  'Construção contínua': [
+    'Ongoing work',
+    'En construcción continua'
+  ],
   'Escrita técnica · Engenharia de software': [
     'Technical writing · Software engineering',
     'Redacción técnica · Ingeniería de software'
   ],
-  'Compartilhar aprendizados também faz parte da jornada': [
-    'Sharing what I learn is part of the journey too',
-    'Compartir lo aprendido también forma parte del camino'
+  'Cases, experiências e aprendizados técnicos': [
+    'Case studies, technical experiences, and lessons learned',
+    'Casos, experiencias y aprendizajes técnicos'
   ],
-  'Um espaço para compartilhar aprendizados e experiências em tecnologia.': [
-    'A space to share what I learn and my experiences in technology.',
-    'Un espacio para compartir aprendizajes y experiencias en tecnología.'
+  'Um espaço em construção para aprofundar os temas que levo às palestras.': [
+    'A work in progress to explore the topics I bring to my talks in more depth.',
+    'Un espacio en construcción para profundizar en los temas que llevo a mis charlas.'
   ],
-  'Ainda estou preparando os primeiros artigos. A ideia é publicar mensalmente e também sempre que surgir algo bacana para compartilhar.': [
-      'I’m preparing my first articles. I plan to publish monthly and whenever I have something useful to share.',
-      'Estoy preparando mis primeros artículos. La idea es publicar cada mes y también cuando surja algo interesante para compartir.'
-    ],
-  'Escrita técnica': ['Technical writing', 'Redacción técnica'],
-  'Acessar perfil': ['Visit profile', 'Visitar perfil'],
-  'Construção contínua': ['Ongoing', 'En construcción continua'],
-  'Setembro de 2026': ['September 2026', 'Septiembre de 2026'],
-  'Palestrante | Painelista': ['Speaker | Panelist', 'Ponente | Panelista'],
+  'Quero compartilhar versões mais técnicas dos cases, experiências relevantes para a comunidade e dicas ou aprendizados de livros técnicos.': [
+    'I plan to share more technical versions of these case studies, relevant engineering experiences, and tips or lessons from technical books.',
+    'Quiero compartir versiones más técnicas de estos casos, experiencias de ingeniería útiles para la comunidad y consejos o aprendizajes de libros técnicos.'
+  ],
+  'Cases de palestras': ['Talk case studies', 'Casos de charlas'],
+  'Experiências técnicas': ['Technical experiences', 'Experiencias técnicas'],
+  'Livros técnicos': ['Technical books', 'Libros técnicos'],
+  'Ler artigo': ['Read article', 'Leer artículo'],
+  'Ver perfil no DEV.to': ['View my DEV.to profile', 'Ver mi perfil en DEV.to'],
   'Uma feature, quatro microsserviços': [
     'One feature, four microservices',
     'Una funcionalidad, cuatro microservicios'
   ],
-  'Trilha Arquitetura Java · The Developer’s Conference': [
-    'Java Architecture track · The Developer’s Conference',
-    'Track de Arquitectura Java · The Developer’s Conference'
-  ],
-  'Compartilhei aprendizados de uma feature que atravessa quatro microsserviços, com Server-Driven UI, programação reativa e um bug real de Mono.zip() num fan-out de sete fontes de dados. Também integrei o painel “Arquitetura Java em Tempos de IA: fundamentos, contexto e decisões que ainda importam”. Entre palestras, revi pessoas queridas e fiz novas conexões.': [
-      'I shared lessons from a feature spanning four microservices, using Server-Driven UI and reactive programming, including a real Mono.zip() bug in a fan-out across seven data sources. I also joined the panel “Java Architecture in the Age of AI: fundamentals, context, and decisions that still matter.” Between talks, I reconnected with friends and made new connections.',
-      'Compartí aprendizajes de una funcionalidad que atraviesa cuatro microservicios, con Server-Driven UI, programación reactiva y un error real de Mono.zip() en una distribución fan-out (reparto de solicitudes) entre siete fuentes de datos. También participé en el panel “Arquitectura Java en tiempos de IA: fundamentos, contexto y decisiones que aún importan”. Entre charlas, reencontré a personas queridas e hice nuevas conexiones.'
-    ],
   'Programação reativa': ['Reactive programming', 'Programación reactiva'],
-  'Demo interativa': ['Interactive demo', 'Demo interactiva'],
   Slides: ['Slides', 'Diapositivas'],
   Repositório: ['Repository', 'Repositorio'],
   'Setembro de 2025': ['September 2025', 'Septiembre de 2025'],
@@ -318,9 +341,9 @@ const translations = {
     'Community Lounge · The Developer’s Conference',
     'Community Lounge · The Developer’s Conference'
   ],
-  'Participei do painel “Além da Sala de Aula: Como a Comunidade Tech Transforma a Jornada Universitária”, no Community Lounge do TDC São Paulo 2025.': [
-      'I joined the panel “Beyond the Classroom: How the Tech Community Shapes the University Journey” at the TDC São Paulo 2025 Community Lounge.',
-      'Participé en el panel “Más allá del aula: cómo la comunidad tecnológica transforma la vida universitaria”, en el Community Lounge del TDC São Paulo 2025.'
+  'Conversei sobre como as comunidades tech podem apoiar a jornada de estudantes universitários.': [
+      'I spoke about how tech communities can support university students in their journey.',
+      'Conversé sobre cómo las comunidades tecnológicas pueden apoyar el recorrido de estudiantes universitarios.'
     ],
   'Registro no LinkedIn': ['LinkedIn post', 'Publicación de LinkedIn'],
   'Comunidade tech': ['Tech community', 'Comunidad tecnológica'],
@@ -352,9 +375,9 @@ const translations = {
     'The role developers play in creating more inclusive technology.',
     'El papel de quienes desarrollan en la creación de tecnología más inclusiva.'
   ],
-  'Na Semana da Computação do Centro Universitário Adventista de São Paulo, falei sobre como profissionais de tecnologia podem criar soluções que promovam inclusão e acessibilidade, inclusive para pessoas com deficiências auditivas ou visuais. Depois da palestra, estudantes me procuraram para conversar sobre um projeto de inclusão na faculdade. Essa troca foi a melhor motivação para atravessar o nervosismo de subir ao palco.': [
-      'At the Computer Science Week at Centro Universitário Adventista de São Paulo, I spoke about how technology professionals can create solutions that promote inclusion and accessibility, including for people with hearing or visual impairments. After the talk, students approached me about an inclusion project at their college. That exchange helped me overcome the nerves of taking the stage.',
-      'En la Semana de Computación del Centro Universitário Adventista de São Paulo, hablé sobre cómo los profesionales de tecnología pueden crear soluciones que promuevan la inclusión y la accesibilidad, también para personas con discapacidad auditiva o visual. Después de la charla, estudiantes se acercaron para conversar sobre un proyecto de inclusión en la universidad. Ese intercambio fue la mejor motivación para superar los nervios de subir al escenario.'
+  'Falei sobre como criar soluções mais inclusivas e acessíveis, inclusive para pessoas com deficiências auditivas ou visuais. Depois da palestra, estudantes me procuraram para conversar sobre um projeto de inclusão na faculdade.': [
+      'I spoke about creating more inclusive and accessible solutions, including for people with hearing or visual disabilities. After the talk, students approached me to discuss an inclusion project at their university.',
+      'Hablé sobre cómo crear soluciones más inclusivas y accesibles, incluso para personas con discapacidades auditivas o visuales. Después de la charla, estudiantes se acercaron para conversar sobre un proyecto de inclusión en la facultad.'
     ],
   Acessibilidade: ['Accessibility', 'Accesibilidad'],
   'Palestra no Canva': ['Talk on Canva', 'Charla en Canva'],
@@ -384,10 +407,6 @@ const translations = {
   'Foto oficial do IWD São Paulo 2025, com a comunidade reunida': [
     'Official IWD São Paulo 2025 photo with the community together',
     'Foto oficial de IWD São Paulo 2025 con la comunidad reunida'
-  ],
-  'Lary Souza participando do painel no TDC São Paulo 2026': [
-    'Lary Souza on a panel at TDC São Paulo 2026',
-    'Lary Souza participando en el panel de TDC São Paulo 2026'
   ],
   'Lary Souza participando do painel no TDC São Paulo 2025': [
     'Lary Souza on a panel at TDC São Paulo 2025',
