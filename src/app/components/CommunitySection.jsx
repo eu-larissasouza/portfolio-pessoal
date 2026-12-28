@@ -33,6 +33,34 @@ const moments = [
     color: 'orange'
   },
   {
+    title: 'DevFest São Paulo 2026',
+    year: 'Novembro de 2026',
+    role: 'Palestrante',
+    heading: 'Código que fala',
+    summary: 'GDG Cloud São Paulo · FIAP Paulista',
+    description:
+      'Falei sobre observabilidade na prática, sem jargão e sem depender de ferramenta, a partir de um caso de falha em um fluxo de reembolso.',
+    topics: ['Observabilidade', 'Logs', 'Métricas', 'Alertas'],
+    image: '/images/lary/devfest2026-palestra.jpg',
+    alt: 'Lary Souza palestrando no DevFest São Paulo 2026',
+    links: [{ label: 'Ver o projeto', href: '#projeto-devfest' }],
+    color: 'pink'
+  },
+  {
+    title: 'TDC São Paulo 2026',
+    year: 'Setembro de 2026',
+    role: 'Palestrante | Painelista',
+    heading: 'Uma feature, quatro microsserviços',
+    summary: 'Trilha Arquitetura Java · The Developer’s Conference',
+    description:
+      'Além da palestra, integrei o painel “Arquitetura Java em Tempos de IA: fundamentos, contexto e decisões que ainda importam”. Entre palestras, revi pessoas queridas e fiz novas conexões.',
+    topics: ['SDUI', 'Java', 'Programação reativa', 'Feature flag'],
+    image: '/images/lary/TDCSP2026_palestra.jpg',
+    alt: 'Lary Souza participando do painel no TDC São Paulo 2026',
+    links: [{ label: 'Ver o projeto', href: '#projeto-tdc' }],
+    color: 'blue'
+  },
+  {
     title: 'TDC São Paulo 2025',
     year: 'Setembro de 2025',
     role: 'Painelista',
@@ -295,10 +323,10 @@ export default function CommunitySection() {
                                 className="button button-primary"
                                 key={link.label}
                                 href={link.href}
-                                target="_blank"
+                                target={link.href.startsWith('#') ? undefined : '_blank'}
                                 rel="noreferrer"
                               >
-                                {link.label}
+                                {t(link.label)}
                               </a>
                             ))}
                           </div>

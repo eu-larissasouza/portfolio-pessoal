@@ -3,6 +3,7 @@ import { useTranslate } from './LanguageProvider'
 
 const projects = [
   {
+    id: 'projeto-devfest',
     title: 'Código que fala',
     context: 'Palestra · DevFest São Paulo 2026',
     problem:
@@ -25,6 +26,7 @@ const projects = [
     ]
   },
   {
+    id: 'projeto-tdc',
     title: 'Uma feature, quatro microsserviços',
     context: 'Palestra · TDC São Paulo 2026',
     problem:
@@ -57,7 +59,7 @@ export default function ProjectsSection() {
       {/* TODO: Avaliar um carrossel quando houver mais cases. */}
       <div className="project-grid">
         {projects.map(project => (
-          <article className="project-card" key={project.title}>
+          <article className="project-card" id={project.id} key={project.title}>
             <p className="project-context">{t(project.context)}</p>
             <h3>{t(project.title)}</h3>
             <p>

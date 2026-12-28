@@ -4,6 +4,23 @@ import { createContext, useContext, useEffect, useState } from 'react'
 const LanguageContext = createContext({ language: 'pt', setLanguage: () => {} })
 const locale = { pt: 'pt-BR', en: 'en', es: 'es' }
 const translations = {
+  'Ver o projeto': ['See the project', 'Ver el proyecto'],
+  'Novembro de 2026': ['November 2026', 'Noviembre de 2026'],
+  'Setembro de 2026': ['September 2026', 'Septiembre de 2026'],
+  'Palestrante | Painelista': ['Speaker | Panelist', 'Ponente | Panelista'],
+  'GDG Cloud São Paulo · FIAP Paulista': ['GDG Cloud São Paulo · FIAP Paulista', 'GDG Cloud São Paulo · FIAP Paulista'],
+  'Trilha Arquitetura Java · The Developer’s Conference': ['Java Architecture track · The Developer’s Conference', 'Track de Arquitectura Java · The Developer’s Conference'],
+  'Logs': ['Logs', 'Logs'],
+  'Métricas': ['Metrics', 'Métricas'],
+  'Alertas': ['Alerts', 'Alertas'],
+  'SDUI': ['SDUI', 'SDUI'],
+  'Java': ['Java', 'Java'],
+  'DevFest São Paulo 2026': ['DevFest São Paulo 2026', 'DevFest São Paulo 2026'],
+  'TDC São Paulo 2026': ['TDC São Paulo 2026', 'TDC São Paulo 2026'],
+  'Lary Souza palestrando no DevFest São Paulo 2026': ['Lary Souza speaking at DevFest São Paulo 2026', 'Lary Souza dando una charla en DevFest São Paulo 2026'],
+  'Lary Souza participando do painel no TDC São Paulo 2026': ['Lary Souza on a panel at TDC São Paulo 2026', 'Lary Souza participando en el panel de TDC São Paulo 2026'],
+  'Falei sobre observabilidade na prática, sem jargão e sem depender de ferramenta, a partir de um caso de falha em um fluxo de reembolso.': ['I spoke about practical observability, without jargon or tool lock-in, starting from a failure case in a refund flow.', 'Hablé sobre observabilidad en la práctica, sin jerga y sin depender de herramientas, a partir de un caso de falla en un flujo de reembolso.'],
+  'Além da palestra, integrei o painel “Arquitetura Java em Tempos de IA: fundamentos, contexto e decisões que ainda importam”. Entre palestras, revi pessoas queridas e fiz novas conexões.': ['Besides my talk, I joined the panel “Java Architecture in the AI Era: fundamentals, context, and decisions that still matter”. Between sessions, I caught up with dear people and made new connections.', 'Además de la charla, participé en el panel “Arquitectura Java en tiempos de IA: fundamentos, contexto y decisiones que aún importan”. Entre charlas, me reencontré con personas queridas e hice nuevas conexiones.'],
   'Ver menos': ['See less', 'Ver menos'],
   'Ver mais': ['See more', 'Ver más'],
   'Foco em backend com Java, Go e Kotlin em sistemas de larga escala, com experiência full stack.': ['Backend focus with Java, Go, and Kotlin in large-scale systems, with full stack experience.', 'Foco en backend con Java, Go y Kotlin en sistemas a gran escala, con experiencia full stack.'],
