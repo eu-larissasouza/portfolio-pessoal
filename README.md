@@ -27,7 +27,8 @@ Este é o meu portfólio pessoal. Ele reúne quem eu sou como engenheira backend
 
 <!-- Para incluir o vídeo: edite este README no github.com, arraste o arquivo MP4 para esta linha e o GitHub gera o link do player. -->
 
-https://github.com/user-attachments/assets/51b85df2-8b8d-4340-81ba-d18c9fb6450c
+https://github.com/user-attachments/assets/fade9f31-a382-43d1-8185-0b43bf771778
+
 
 ## O que tem no site
 
