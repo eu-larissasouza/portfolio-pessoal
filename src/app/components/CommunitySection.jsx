@@ -119,14 +119,6 @@ const moments = [
       {
         label: 'Registro no LinkedIn',
         href: 'https://www.linkedin.com/feed/update/urn:li:activity:7253436810142380032/'
-      },
-      {
-        label: 'Comunidade 7tech',
-        href: 'https://www.linkedin.com/company/comunidade7tech/'
-      },
-      {
-        label: 'Italo Gabriel',
-        href: 'https://www.linkedin.com/in/italogabrielcs/'
       }
     ],
     color: 'orange'
@@ -290,7 +282,9 @@ export default function CommunitySection() {
                   <small>{t(item.year)}</small>
                 </button>
                 {isActive && (
-                  <div className={`event-body${expanded ? ' is-expanded' : ''}`}>
+                  <div
+                    className={`event-body${expanded ? ' is-expanded' : ''}`}
+                  >
                     <div className="event-copy" ref={activeMomentRef}>
                       <p className="event-kicker">
                         {item.title} <span>{item.year}</span>
@@ -323,7 +317,11 @@ export default function CommunitySection() {
                                 className="button button-primary"
                                 key={link.label}
                                 href={link.href}
-                                target={link.href.startsWith('#') ? undefined : '_blank'}
+                                target={
+                                  link.href.startsWith('#')
+                                    ? undefined
+                                    : '_blank'
+                                }
                                 rel="noreferrer"
                               >
                                 {t(link.label)}

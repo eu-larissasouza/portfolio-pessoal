@@ -8,47 +8,104 @@ const translations = {
   'Novembro de 2026': ['November 2026', 'Noviembre de 2026'],
   'Setembro de 2026': ['September 2026', 'Septiembre de 2026'],
   'Palestrante | Painelista': ['Speaker | Panelist', 'Ponente | Panelista'],
-  'GDG Cloud São Paulo · FIAP Paulista': ['GDG Cloud São Paulo · FIAP Paulista', 'GDG Cloud São Paulo · FIAP Paulista'],
-  'Trilha Arquitetura Java · The Developer’s Conference': ['Java Architecture track · The Developer’s Conference', 'Track de Arquitectura Java · The Developer’s Conference'],
-  'Logs': ['Logs', 'Logs'],
-  'Métricas': ['Metrics', 'Métricas'],
-  'Alertas': ['Alerts', 'Alertas'],
-  'SDUI': ['SDUI', 'SDUI'],
-  'Java': ['Java', 'Java'],
-  'DevFest São Paulo 2026': ['DevFest São Paulo 2026', 'DevFest São Paulo 2026'],
+  'GDG Cloud São Paulo · FIAP Paulista': [
+    'GDG Cloud São Paulo · FIAP Paulista',
+    'GDG Cloud São Paulo · FIAP Paulista'
+  ],
+  'Trilha Arquitetura Java · The Developer’s Conference': [
+    'Java Architecture track · The Developer’s Conference',
+    'Track de Arquitectura Java · The Developer’s Conference'
+  ],
+  Logs: ['Logs', 'Logs'],
+  Métricas: ['Metrics', 'Métricas'],
+  Alertas: ['Alerts', 'Alertas'],
+  SDUI: ['SDUI', 'SDUI'],
+  Java: ['Java', 'Java'],
+  'DevFest São Paulo 2026': [
+    'DevFest São Paulo 2026',
+    'DevFest São Paulo 2026'
+  ],
   'TDC São Paulo 2026': ['TDC São Paulo 2026', 'TDC São Paulo 2026'],
-  'Lary Souza palestrando no DevFest São Paulo 2026': ['Lary Souza speaking at DevFest São Paulo 2026', 'Lary Souza dando una charla en DevFest São Paulo 2026'],
-  'Lary Souza participando do painel no TDC São Paulo 2026': ['Lary Souza on a panel at TDC São Paulo 2026', 'Lary Souza participando en el panel de TDC São Paulo 2026'],
-  'Falei sobre observabilidade na prática, sem jargão e sem depender de ferramenta, a partir de um caso de falha em um fluxo de reembolso.': ['I spoke about practical observability, without jargon or tool lock-in, starting from a failure case in a refund flow.', 'Hablé sobre observabilidad en la práctica, sin jerga y sin depender de herramientas, a partir de un caso de falla en un flujo de reembolso.'],
-  'Além da palestra, integrei o painel “Arquitetura Java em Tempos de IA: fundamentos, contexto e decisões que ainda importam”. Entre palestras, revi pessoas queridas e fiz novas conexões.': ['Besides my talk, I joined the panel “Java Architecture in the AI Era: fundamentals, context, and decisions that still matter”. Between sessions, I caught up with dear people and made new connections.', 'Además de la charla, participé en el panel “Arquitectura Java en tiempos de IA: fundamentos, contexto y decisiones que aún importan”. Entre charlas, me reencontré con personas queridas e hice nuevas conexiones.'],
+  'Lary Souza palestrando no DevFest São Paulo 2026': [
+    'Lary Souza speaking at DevFest São Paulo 2026',
+    'Lary Souza dando una charla en DevFest São Paulo 2026'
+  ],
+  'Lary Souza participando do painel no TDC São Paulo 2026': [
+    'Lary Souza on a panel at TDC São Paulo 2026',
+    'Lary Souza participando en el panel de TDC São Paulo 2026'
+  ],
+  'Falei sobre observabilidade na prática, sem jargão e sem depender de ferramenta, a partir de um caso de falha em um fluxo de reembolso.':
+    [
+      'I spoke about practical observability, without jargon or tool lock-in, starting from a failure case in a refund flow.',
+      'Hablé sobre observabilidad en la práctica, sin jerga y sin depender de herramientas, a partir de un caso de falla en un flujo de reembolso.'
+    ],
+  'Além da palestra, integrei o painel “Arquitetura Java em Tempos de IA: fundamentos, contexto e decisões que ainda importam”. Entre palestras, revi pessoas queridas e fiz novas conexões.':
+    [
+      'Besides my talk, I joined the panel “Java Architecture in the AI Era: fundamentals, context, and decisions that still matter”. Between sessions, I caught up with dear people and made new connections.',
+      'Además de la charla, participé en el panel “Arquitectura Java en tiempos de IA: fundamentos, contexto y decisiones que aún importan”. Entre charlas, me reencontré con personas queridas e hice nuevas conexiones.'
+    ],
   'Ver menos': ['See less', 'Ver menos'],
   'Ver mais': ['See more', 'Ver más'],
-  'Foco em backend com Java, Go e Kotlin em sistemas de larga escala, com experiência full stack.': ['Backend focus with Java, Go, and Kotlin in large-scale systems, with full stack experience.', 'Foco en backend con Java, Go y Kotlin en sistemas a gran escala, con experiencia full stack.'],
-  'Estou explorando a mentoria por meio do Instituto Joule.': ['I’m exploring mentorship through Instituto Joule.', 'Estoy explorando la mentoría por medio del Instituto Joule.'],
-  'Onde compartilho e aprendo': ['Where I share and learn', 'Donde comparto y aprendo'],
-  'Projetos': ['Projects', 'Proyectos'],
-  'O que eu construí': ['What I’ve built', 'Lo que construí'],
-  'Problema': ['Problem', 'Problema'],
-  'O que eu fiz': ['What I did', 'Lo que hice'],
-  'Conheça o Instituto Joule': ['Meet Instituto Joule', 'Conoce el Instituto Joule'],
-  'Código': ['Code', 'Código'],
-  'Observabilidade': ['Observability', 'Observabilidad'],
-  'Palestra · DevFest São Paulo 2026': ['Talk · DevFest São Paulo 2026', 'Charla · DevFest São Paulo 2026'],
-  'Palestra · TDC São Paulo 2026': ['Talk · TDC São Paulo 2026', 'Charla · TDC São Paulo 2026'],
-  'Código que fala': ['Code that speaks', 'Código que habla'],
-  'Como aplicar observabilidade para entender o que acontece em produção, sem depender de uma ferramenta específica?': [
-    'How can observability help us understand what is happening in production without relying on a specific tool?',
-    '¿Cómo aplicar la observabilidad para entender lo que ocurre en producción sin depender de una herramienta específica?'
+  'Foco em backend com Java, Go e Kotlin em sistemas de larga escala, com experiência full stack.':
+    [
+      'Backend focus with Java, Go, and Kotlin in large-scale systems, with full stack experience.',
+      'Foco en backend con Java, Go y Kotlin en sistemas a gran escala, con experiencia full stack.'
+    ],
+  'Estou explorando a mentoria por meio do Instituto Joule.': [
+    'I’m exploring mentorship through Instituto Joule.',
+    'Estoy explorando la mentoría por medio del Instituto Joule.'
   ],
-  'Criei a palestra, os slides e uma demo que simula o reembolso antes e depois de separar regra de negócio tratada de falha a investigar.': ['I created the talk, the slides, and a demo that simulates the refund before and after separating handled business rules from failures to investigate.', 'Creé la charla, las diapositivas y una demo que simula el reembolso antes y después de separar la regla de negocio tratada de la falla a investigar.'],
-  'Como entregar uma funcionalidade que atravessa vários serviços em um ecossistema Java de alta escala?': ['How do you ship a feature that spans several services in a high-scale Java ecosystem?', '¿Cómo entregar una funcionalidad que atraviesa varios servicios en un ecosistema Java de gran escala?'],
-  'Criei a palestra, os slides e uma demo sobre Server-Driven UI, programação reativa e o paralelismo com Mono.zip.': ['I created the talk, the slides, and a demo about Server-Driven UI, reactive programming, and parallelism with Mono.zip.', 'Creé la charla, las diapositivas y una demo sobre Server-Driven UI, programación reactiva y paralelismo con Mono.zip.'],
+  'Onde compartilho e aprendo': [
+    'Where I share and learn',
+    'Donde comparto y aprendo'
+  ],
+  Projetos: ['Projects', 'Proyectos'],
+  'O que eu construí': ['What I’ve built', 'Lo que construí'],
+  Problema: ['Problem', 'Problema'],
+  'O que eu fiz': ['What I did', 'Lo que hice'],
+  'Conheça o Instituto Joule': [
+    'Meet Instituto Joule',
+    'Conoce el Instituto Joule'
+  ],
+  Código: ['Code', 'Código'],
+  Observabilidade: ['Observability', 'Observabilidad'],
+  'Palestra · DevFest São Paulo 2026': [
+    'Talk · DevFest São Paulo 2026',
+    'Charla · DevFest São Paulo 2026'
+  ],
+  'Palestra · TDC São Paulo 2026': [
+    'Talk · TDC São Paulo 2026',
+    'Charla · TDC São Paulo 2026'
+  ],
+  'Código que fala': ['Code that speaks', 'Código que habla'],
+  'Como aplicar observabilidade para entender o que acontece em produção, sem depender de uma ferramenta específica?':
+    [
+      'How can observability help us understand what is happening in production without relying on a specific tool?',
+      '¿Cómo aplicar la observabilidad para entender lo que ocurre en producción sin depender de una herramienta específica?'
+    ],
+  'Criei a palestra, os slides e uma demo que simula o reembolso antes e depois de separar regra de negócio tratada de falha a investigar.':
+    [
+      'I created the talk, the slides, and a demo that simulates the refund before and after separating handled business rules from failures to investigate.',
+      'Creé la charla, las diapositivas y una demo que simula el reembolso antes y después de separar la regla de negocio tratada de la falla a investigar.'
+    ],
+  'Como entregar uma funcionalidade que atravessa vários serviços em um ecossistema Java de alta escala?':
+    [
+      'How do you ship a feature that spans several services in a high-scale Java ecosystem?',
+      '¿Cómo entregar una funcionalidad que atraviesa varios servicios en un ecosistema Java de gran escala?'
+    ],
+  'Criei a palestra, os slides e uma demo sobre Server-Driven UI, programação reativa e o paralelismo com Mono.zip.':
+    [
+      'I created the talk, the slides, and a demo about Server-Driven UI, reactive programming, and parallelism with Mono.zip.',
+      'Creé la charla, las diapositivas y una demo sobre Server-Driven UI, programación reactiva y paralelismo con Mono.zip.'
+    ],
   'São Paulo, Brasil': ['São Paulo, Brazil', 'São Paulo, Brasil'],
-  'Conteúdo técnico e de carreira em conferências e eventos universitários, de arquitetura Java a inclusão e acessibilidade.': [
+  'Conteúdo técnico e de carreira em conferências e eventos universitários, de arquitetura Java a inclusão e acessibilidade.':
+    [
       'Technical and career content at conferences and university events, from Java architecture to inclusion and accessibility.',
       'Contenido técnico y de carrera en conferencias y eventos universitarios, desde arquitectura Java hasta inclusión y accesibilidad.'
     ],
-  'Também me voluntario para contribuir com comunidades em eventos, compartilhar aprendizados e aproximar mais pessoas da tecnologia.': [
+  'Também me voluntario para contribuir com comunidades em eventos, compartilhar aprendizados e aproximar mais pessoas da tecnologia.':
+    [
       'I also volunteer at events to support communities, share what I learn, and bring more people into technology.',
       'También hago voluntariado en eventos para apoyar comunidades, compartir aprendizajes y acercar a más personas a la tecnología.'
     ],
@@ -65,17 +122,21 @@ const translations = {
     'Enjoy every moment of',
     'Disfruta cada momento de'
   ],
-  'sua jornada.': [
-    'your journey.',
-    'tu recorrido.'
+  'sua jornada.': ['your journey.', 'tu recorrido.'],
+  'Software Engineer': [
+    'Software Engineer',
+    'Ingeniera de software (Software Engineer)'
   ],
-  'Software Engineer': ['Software Engineer', "Ingeniera de software (Software Engineer)"],
   Atual: ['Present', 'Actualidad'],
-  'Atuação backend com Java, Spring Boot, Project Reactor e Go, em desenvolvimento, arquitetura, sustentação, testes automatizados e observabilidade. Participação em iniciativas no Brasil, México e Argentina.': [
+  'Atuação backend com Java, Spring Boot, Project Reactor e Go, em desenvolvimento, arquitetura, sustentação, testes automatizados e observabilidade. Participação em iniciativas no Brasil, México e Argentina.':
+    [
       'Backend work with Java, Spring Boot, Project Reactor, and Go across development, architecture, operations, automated testing, and observability. Contributing to initiatives in Brazil, Mexico, and Argentina.',
       'Trabajo backend con Java, Spring Boot, Project Reactor y Go en desarrollo, arquitectura, mantenimiento, pruebas automatizadas y observabilidad. Participación en iniciativas en Brasil, México y Argentina.'
     ],
-  'Técnico integrado · IFSP': ['Integrated technical program · IFSP', "Formación técnica integrada · IFSP"],
+  'Técnico integrado · IFSP': [
+    'Integrated technical program · IFSP',
+    'Formación técnica integrada · IFSP'
+  ],
   'Análise e Desenvolvimento de Sistemas': [
     'Systems Analysis and Development',
     'Análisis y Desarrollo de Sistemas'
@@ -89,22 +150,25 @@ const translations = {
     'Code, stage, and community.',
     'Código, escenario y comunidad.'
   ],
-  'Sou Larissa Souza, mas todo mundo me chama de Lary. Trabalho com engenharia backend em ecossistemas Java de alta escala, entregando funcionalidades que atravessam vários microsserviços.': [
+  'Sou Larissa Souza, mas todo mundo me chama de Lary. Trabalho com engenharia backend em ecossistemas Java de alta escala, entregando funcionalidades que atravessam vários microsserviços.':
+    [
       'I’m Larissa Souza, though everyone calls me Lary. I work in backend engineering across large-scale Java ecosystems, delivering features that span multiple microservices.',
       'Soy Larissa Souza, aunque todos me llaman Lary. Trabajo en ingeniería backend en ecosistemas Java de gran escala y desarrollo funcionalidades que abarcan varios microservicios.'
     ],
-  'Fora do código, construo comunidade. Subo no palco para compartilhar o que aprendi em produção e conversar sobre carreira, inclusão e acessibilidade. Também escrevo conteúdo técnico para quem está começando e para quem já está no meio da jornada.': [
+  'Fora do código, construo comunidade. Subo no palco para compartilhar o que aprendi em produção e conversar sobre carreira, inclusão e acessibilidade. Também escrevo conteúdo técnico para quem está começando e para quem já está no meio da jornada.':
+    [
       'Beyond code, I build community. I take the stage to share what I’ve learned in production and talk about careers, inclusion, and accessibility. I also write technical content for people starting out and those already on the journey.',
       'Además del código, construyo comunidad. Subo al escenario para compartir lo que aprendí en producción y hablar sobre carrera, inclusión y accesibilidad. También escribo contenido técnico para quienes comienzan y quienes ya están en el camino.'
     ],
-  'Acredito na tecnologia como ferramenta para melhorar a vida das pessoas e em comunidades fortes como parte essencial dessa construção.': [
+  'Acredito na tecnologia como ferramenta para melhorar a vida das pessoas e em comunidades fortes como parte essencial dessa construção.':
+    [
       'I believe technology can improve people’s lives, and strong communities are an essential part of making that happen.',
       'Creo que la tecnología puede mejorar la vida de las personas y que las comunidades sólidas son esenciales para lograrlo.'
     ],
   Base: ['Location', 'Ubicación'],
   Foco: ['Focus', 'Enfoque'],
   'Engenharia backend': ['Backend engineering', 'Ingeniería backend'],
-  'Engenharia': ['Engineering', 'Ingeniería'],
+  Engenharia: ['Engineering', 'Ingeniería'],
   'Backend engineering + Tech community': [
     'Backend engineering + Tech community',
     'Backend engineering + Tech community'
@@ -168,7 +232,8 @@ const translations = {
     'Talks and behind the scenes',
     'Charlas y detrás de escena'
   ],
-  'Selecione um evento para explorar fotos, materiais e registros disponíveis.': [
+  'Selecione um evento para explorar fotos, materiais e registros disponíveis.':
+    [
       'Select an event to explore available photos, materials, and highlights.',
       'Selecciona un evento para explorar fotos, materiales y registros disponibles.'
     ],
@@ -180,7 +245,8 @@ const translations = {
     'A little of what I built and learned at each event.',
     'Un poco de lo que construí y aprendí en cada encuentro.'
   ],
-  'Atuação backend com Java, Golang e Kotlin em sistemas de larga escala. Funcionalidades distribuídas com contratos claros, testes automatizados, observabilidade e qualidade.': [
+  'Atuação backend com Java, Golang e Kotlin em sistemas de larga escala. Funcionalidades distribuídas com contratos claros, testes automatizados, observabilidade e qualidade.':
+    [
       'Backend engineering with Java, Go, and Kotlin in large-scale systems. Distributed features with clear contracts, automated tests, observability, and quality.',
       'Trabajo backend con Java, Go y Kotlin en sistemas a gran escala. Funcionalidades distribuidas con contratos claros, pruebas automatizadas, observabilidad y calidad.'
     ],
@@ -214,23 +280,28 @@ const translations = {
     'Development Intern',
     'Pasante de Desarrollo'
   ],
-  'Formação prática em Java, Spring Boot, desenvolvimento backend e padrões de engenharia do ecossistema Mercado Livre.': [
+  'Formação prática em Java, Spring Boot, desenvolvimento backend e padrões de engenharia do ecossistema Mercado Livre.':
+    [
       'Hands-on training in Java, Spring Boot, backend development, and engineering practices across Mercado Livre’s ecosystem.',
       'Formación práctica en Java, Spring Boot, desarrollo backend y prácticas de ingeniería del ecosistema de Mercado Livre.'
     ],
-  'Desenvolvimento backend com Java, uso de serviços AWS como SQS e documentação técnica.': [
+  'Desenvolvimento backend com Java, uso de serviços AWS como SQS e documentação técnica.':
+    [
       'Backend development with Java, AWS services such as SQS, and technical documentation.',
       'Desarrollo backend con Java, servicios de AWS como SQS y documentación técnica.'
     ],
-  'Acompanhamento da operação e disponibilidade de sistemas críticos, com ferramentas de monitoração e apoio à documentação operacional.': [
+  'Acompanhamento da operação e disponibilidade de sistemas críticos, com ferramentas de monitoração e apoio à documentação operacional.':
+    [
       'Monitoring the operation and availability of critical systems, using monitoring tools and supporting operational documentation.',
       'Seguimiento de la operación y disponibilidad de sistemas críticos, con herramientas de monitoreo y apoyo a la documentación operativa.'
     ],
-  'Desenvolvimento e evolução de produtos, migrações técnicas e investigação de problemas com Java.': [
+  'Desenvolvimento e evolução de produtos, migrações técnicas e investigação de problemas com Java.':
+    [
       'Product development and evolution, technical migrations, and Java issue investigation.',
       'Desarrollo y evolución de productos, migraciones técnicas e investigación de problemas con Java.'
     ],
-  'Formação em SQL, PL/SQL, Java e React, seguida de atuação na área de Engenharia de Produto.': [
+  'Formação em SQL, PL/SQL, Java e React, seguida de atuação na área de Engenharia de Produto.':
+    [
       'Training in SQL, PL/SQL, Java, and React, followed by work in Product Engineering.',
       'Formación en SQL, PL/SQL, Java y React, seguida de trabajo en Ingeniería de Producto.'
     ],
@@ -243,7 +314,8 @@ const translations = {
     'Aug. 2023 — Apr. 2026 · not completed',
     'ago. 2023 — abr. 2026 · sin concluir'
   ],
-  'Conhecimentos da graduação aproveitados na transferência externa para ADS no Senac São Paulo.': [
+  'Conhecimentos da graduação aproveitados na transferência externa para ADS no Senac São Paulo.':
+    [
       'Coursework applied toward an external transfer to the Systems Analysis and Development program at Senac São Paulo.',
       'Conocimientos aprovechados en el traslado externo a Análisis y Desarrollo de Sistemas en Senac São Paulo.'
     ],
@@ -285,7 +357,8 @@ const translations = {
     'Connections that continue beyond the event.',
     'Conexiones que continúan después del evento.'
   ],
-  'Entre uma palestra e outra, conheço pessoas novas, reencontro quem já faz parte da minha trajetória e troco experiências. Esses encontros ampliam meu olhar sobre tecnologia e comunidade.': [
+  'Entre uma palestra e outra, conheço pessoas novas, reencontro quem já faz parte da minha trajetória e troco experiências. Esses encontros ampliam meu olhar sobre tecnologia e comunidade.':
+    [
       'Between talks, I meet new people, reconnect with people already in my journey, and exchange experiences. These encounters broaden my perspective on technology and community.',
       'Entre charlas, conozco personas nuevas, me reencuentro con quienes ya forman parte de mi recorrido e intercambio experiencias. Estos encuentros amplían mi mirada sobre tecnología y comunidad.'
     ],
@@ -299,10 +372,7 @@ const translations = {
   ],
   'Registro visual': ['Photo highlight', 'Registro visual'],
   'Ver momento:': ['View event:', 'Ver evento:'],
-  'Construção contínua': [
-    'Ongoing work',
-    'En construcción continua'
-  ],
+  'Construção contínua': ['Ongoing work', 'En construcción continua'],
   'Escrita técnica · Engenharia de software': [
     'Technical writing · Software engineering',
     'Redacción técnica · Ingeniería de software'
@@ -315,10 +385,11 @@ const translations = {
     'A work in progress to explore the topics I bring to my talks in more depth.',
     'Un espacio en construcción para profundizar en los temas que llevo a mis charlas.'
   ],
-  'Quero compartilhar versões mais técnicas dos cases, experiências relevantes para a comunidade e dicas ou aprendizados de livros técnicos.': [
-    'I plan to share more technical versions of these case studies, relevant engineering experiences, and tips or lessons from technical books.',
-    'Quiero compartir versiones más técnicas de estos casos, experiencias de ingeniería útiles para la comunidad y consejos o aprendizajes de libros técnicos.'
-  ],
+  'Quero compartilhar versões mais técnicas dos cases, experiências relevantes para a comunidade e dicas ou aprendizados de livros técnicos.':
+    [
+      'I plan to share more technical versions of these case studies, relevant engineering experiences, and tips or lessons from technical books.',
+      'Quiero compartir versiones más técnicas de estos casos, experiencias de ingeniería útiles para la comunidad y consejos o aprendizajes de libros técnicos.'
+    ],
   'Cases de palestras': ['Talk case studies', 'Casos de charlas'],
   'Experiências técnicas': ['Technical experiences', 'Experiencias técnicas'],
   'Livros técnicos': ['Technical books', 'Libros técnicos'],
@@ -333,7 +404,8 @@ const translations = {
   Repositório: ['Repository', 'Repositorio'],
   'Setembro de 2025': ['September 2025', 'Septiembre de 2025'],
   Painelista: ['Panelist', 'Panelista'],
-  'Além da sala de aula: como a comunidade tech transforma a jornada universitária': [
+  'Além da sala de aula: como a comunidade tech transforma a jornada universitária':
+    [
       'Beyond the classroom: how tech communities shape the university journey',
       'Más allá del aula: cómo la comunidad tecnológica transforma la vida universitaria'
     ],
@@ -341,7 +413,8 @@ const translations = {
     'Community Lounge · The Developer’s Conference',
     'Community Lounge · The Developer’s Conference'
   ],
-  'Conversei sobre como as comunidades tech podem apoiar a jornada de estudantes universitários.': [
+  'Conversei sobre como as comunidades tech podem apoiar a jornada de estudantes universitários.':
+    [
       'I spoke about how tech communities can support university students in their journey.',
       'Conversé sobre cómo las comunidades tecnológicas pueden apoyar el recorrido de estudiantes universitarios.'
     ],
@@ -360,7 +433,8 @@ const translations = {
     'Live coverage and content for the community.',
     'Cobertura y contenido en tiempo real para la comunidad.'
   ],
-  'Atuei como voluntária nas mídias sociais do GDG São Paulo, registrando momentos e editando vídeos em tempo real durante o IWD São Paulo 2025.': [
+  'Atuei como voluntária nas mídias sociais do GDG São Paulo, registrando momentos e editando vídeos em tempo real durante o IWD São Paulo 2025.':
+    [
       'I volunteered with GDG São Paulo’s social media team, capturing moments and editing videos in real time during IWD São Paulo 2025.',
       'Fui voluntaria en las redes sociales de GDG São Paulo, registrando momentos y editando videos en tiempo real durante IWD São Paulo 2025.'
     ],
@@ -375,13 +449,13 @@ const translations = {
     'The role developers play in creating more inclusive technology.',
     'El papel de quienes desarrollan en la creación de tecnología más inclusiva.'
   ],
-  'Falei sobre como criar soluções mais inclusivas e acessíveis, inclusive para pessoas com deficiências auditivas ou visuais. Depois da palestra, estudantes me procuraram para conversar sobre um projeto de inclusão na faculdade.': [
+  'Falei sobre como criar soluções mais inclusivas e acessíveis, inclusive para pessoas com deficiências auditivas ou visuais. Depois da palestra, estudantes me procuraram para conversar sobre um projeto de inclusão na faculdade.':
+    [
       'I spoke about creating more inclusive and accessible solutions, including for people with hearing or visual disabilities. After the talk, students approached me to discuss an inclusion project at their university.',
       'Hablé sobre cómo crear soluciones más inclusivas y accesibles, incluso para personas con discapacidades auditivas o visuales. Después de la charla, estudiantes se acercaron para conversar sobre un proyecto de inclusión en la facultad.'
     ],
   Acessibilidade: ['Accessibility', 'Accesibilidad'],
   'Palestra no Canva': ['Talk on Canva', 'Charla en Canva'],
-  'Comunidade 7tech': ['7tech community', 'Comunidad 7tech'],
   'Julho de 2024': ['July 2024', 'Julio de 2024'],
   'Voluntária · GDG São Paulo · Palco Dev': [
     'Volunteer · GDG São Paulo · Dev Stage',
@@ -395,7 +469,8 @@ const translations = {
     'Supporting GDG São Paulo at Campus Party Brasil 16.',
     'Apoyo a la comunidad GDG São Paulo durante Campus Party Brasil 16.'
   ],
-  'No Palco Dev, apresentei palestrantes ao público, registrei fotos e vídeos e ajudei a acompanhar as transmissões ao vivo no canal da comunidade.': [
+  'No Palco Dev, apresentei palestrantes ao público, registrei fotos e vídeos e ajudei a acompanhar as transmissões ao vivo no canal da comunidade.':
+    [
       'At the Dev Stage, I introduced speakers, took photos and videos, and helped monitor live streams on the community channel.',
       'En el Escenario Dev, presenté a ponentes, tomé fotos y videos y ayudé a seguir las transmisiones en vivo del canal de la comunidad.'
     ],
@@ -455,15 +530,21 @@ const translations = {
   Carreira: ['Career', 'Carrera'],
   Inclusão: ['Inclusion', 'Inclusión'],
   'GDG São Paulo': ['GDG São Paulo', 'GDG São Paulo'],
-  'Italo Gabriel': ['Italo Gabriel', 'Italo Gabriel'],
   Voluntária: ['Volunteer', 'Voluntaria'],
   Palestrante: ['Speaker', 'Ponente'],
-  'Atuação backend com Java, uso de serviços AWS como SQS e documentação técnica.': [
+  'Atuação backend com Java, uso de serviços AWS como SQS e documentação técnica.':
+    [
       'Backend development with Java, AWS services such as SQS, and technical documentation.',
       'Desarrollo backend con Java, servicios de AWS como SQS y documentación técnica.'
     ],
-  'Currículo disponível apenas em português.': ['This résumé is currently available only in Portuguese.', 'Este currículum solo está disponible en portugués.'],
-  'Keep building. Keep learning. Keep sharing.': ['Keep building. Keep learning. Keep sharing.', 'Sigue construyendo. Sigue aprendiendo. Sigue compartiendo.']
+  'Currículo disponível apenas em português.': [
+    'This résumé is currently available only in Portuguese.',
+    'Este currículum solo está disponible en portugués.'
+  ],
+  'Keep building. Keep learning. Keep sharing.': [
+    'Keep building. Keep learning. Keep sharing.',
+    'Sigue construyendo. Sigue aprendiendo. Sigue compartiendo.'
+  ]
 }
 export function translate(text, language) {
   const value = translations[text]
